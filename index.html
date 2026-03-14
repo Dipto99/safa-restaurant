@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+  ============================================================
+  SAFA FRIED CHICKEN & CAFE — MAIN WEBSITE FILE
+  ============================================================
+  HOW TO UPDATE THIS WEBSITE:
+  
+  1. TO UPDATE CONTACT INFO:
+     Search for "CONTACT INFO" in this file and update the
+     phone number, email address.
+  
+  2. TO UPDATE ORDER LINKS:
+     Search for "ORDER LINKS" and replace the href="#" 
+     placeholders with your actual Uber Eats and 
+     SkipTheDishes restaurant URLs.
+  
+  3. TO UPDATE IMAGES:
+     Simply replace image files in the /images/ folder.
+     Keep the same filenames (hero.jpg, flyer.jpg, etc.)
+  
+  4. TO UPDATE THE SPECIALS FLYER:
+     Just replace /images/flyer.jpg with your new flyer image.
+     No code changes needed!
+  ============================================================
+  -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Safa Fried Chicken & Cafe — Fresh fried chicken, 
+    chicken biryani, beef tehari, breakfast items, and South Asian comfort food in 
+    Toronto on Danforth Ave. Order online via Uber Eats or SkipTheDishes." />
+  <meta name="keywords" content="fried chicken Toronto, chicken biryani Danforth, 
+    halal fried chicken Toronto, Safa Fried Chicken, beef tehari Toronto, 
+    Bangladeshi food Toronto" />
+
+  <!-- Open Graph tags for social sharing -->
+  <meta property="og:title" content="Safa Fried Chicken & Cafe | Toronto" />
+  <meta property="og:description" content="Fresh fried chicken, biryani, beef tehari, 
+    and breakfast in Toronto. Order on Uber Eats or SkipTheDishes." />
+  <meta property="og:image" content="images/hero.jpg" />
+  <meta property="og:type" content="restaurant" />
+
+  <title>Safa Fried Chicken & Cafe | Toronto — Order Online</title>
+
+  <!-- Google Fonts — No maintenance required, loads from CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Favicon — Replace favicon.ico in root folder with your own icon -->
+  <link rel="icon" type="image/jpg" href="images/logo.jpg" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVIGATION BAR
+       To add or rename menu items, edit the <a> tags below.
+  ============================================================ -->
+  <header class="navbar" id="top">
+    <div class="nav-container">
+
+      <!-- Logo -->
+      <!-- TO UPDATE: Replace images/logo.jpg with your logo file -->
+      <a href="#top" class="nav-logo">
+        <img src="images/logo.jpg" 
+             alt="Safa Fried Chicken & Cafe Logo" 
+             class="logo-img"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+        <!-- Fallback text logo if image not found -->
+        <span class="logo-text-fallback" style="display:none;">🍗 Safa</span>
+      </a>
+
+      <!-- Restaurant Name for Desktop -->
+      <span class="nav-brand-name">Safa Fried Chicken & Cafe</span>
+
+      <!-- Hamburger button for mobile -->
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+        <a href="#top" class="nav-link">Home</a>
+        <!-- "Order Online" scrolls to the order section -->
+        <a href="#order" class="nav-link nav-link-order">Order Online</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#specials" class="nav-link">Specials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+       HERO SECTION
+       The big banner at the top of the page.
+       TO UPDATE IMAGE: Replace images/hero.jpg
+  ============================================================ -->
+  <section class="hero" id="hero">
+
+    <!-- Hero background image -->
+    <!-- The CSS uses this as a background. See styles.css .hero selector -->
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+      <!-- Logo in hero -->
+      <div class="hero-logo-wrap">
+        <img src="images/logo.jpg" 
+             alt="Safa Fried Chicken & Cafe" 
+             class="hero-logo"
+             onerror="this.style.display='none'" />
+      </div>
+
+      <h1 class="hero-title">Safa Fried Chicken <span class="amp">&</span> Cafe</h1>
+      <p class="hero-tagline">Fresh Fried Chicken &amp; Comfort Food in Toronto</p>
+      <p class="hero-subtitle">
+        Crispy fried chicken, hearty biryani, beef tehari, <br class="hide-mobile"/>
+        South Asian favourites &amp; breakfast — all on Danforth Ave.
+      </p>
+
+      <!-- ============================================================
+           ORDER BUTTONS — HERO SECTION
+           ORDER LINKS: Replace href="#" with your actual delivery URLs.
+           
+           Uber Eats example:
+           https://www.ubereats.com/store/safa-fried-chicken-cafe/XXXX
+           
+           SkipTheDishes example:
+           https://www.skipthedishes.com/safa-fried-chicken-cafe
+      ============================================================ -->
+      <div class="hero-buttons" id="order">
+        <a href="https://www.ubereats.com/ca/store/safa-fried-chicken-%26-cafe/7oANX5_HVZKveiQ2ai6fPQ?srsltid=AfmBOoolUfrnOcPkfQsRQlzRJjUm2km4k4RpM7RHUYoJVXOYVTaQxnl1"
+           class="btn btn-uber"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Order on Uber Eats">
+          <!-- Uber Eats SVG icon -->
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 
+              10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/>
+          </svg>
+          Order on Uber Eats
+        </a>
+
+        <a href="https://www.skipthedishes.com/safa-fried-chicken-and-cafe"
+           class="btn btn-skip"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Order on SkipTheDishes">
+          <!-- SkipTheDishes icon -->
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 
+              10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+          </svg>
+          Order on SkipTheDishes
+        </a>
+      </div>
+
+      <!-- Scroll indicator -->
+      <a href="#about" class="scroll-down" aria-label="Scroll down">
+        <span class="scroll-arrow">&#8595;</span>
+        <span class="scroll-text">Scroll to explore</span>
+      </a>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       ORDER ONLINE BANNER
+       Secondary order section — visible when user scrolls
+  ============================================================ -->
+  <section class="order-banner" aria-label="Order online">
+    <div class="container">
+      <div class="order-banner-inner">
+        <div class="order-banner-text">
+          <h2>Hungry? Order Now!</h2>
+          <p>Fresh food delivered to your door — hot and fast</p>
+        </div>
+        <div class="order-banner-buttons">
+          <!-- ORDER LINKS: Update these href values with your delivery URLs -->
+          <a href="https://www.ubereats.com/ca/store/safa-fried-chicken-%26-cafe/7oANX5_HVZKveiQ2ai6fPQ?srsltid=AfmBOoolUfrnOcPkfQsRQlzRJjUm2km4k4RpM7RHUYoJVXOYVTaQxnl1" class="btn btn-uber" target="_blank" rel="noopener noreferrer">
+            🚗 Order on Uber Eats
+          </a>
+          <a href="https://www.skipthedishes.com/safa-fried-chicken-and-cafe" class="btn btn-skip" target="_blank" rel="noopener noreferrer">
+            ⚡ Order on SkipTheDishes
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       ABOUT SECTION
+       Edit the text below to update the restaurant description.
+  ============================================================ -->
+  <section class="about section-pad" id="about" aria-label="About us">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-image-wrap">
+          <!-- TO UPDATE: Replace images/food1.jpg with any food photo -->
+          <img src="images/food1.jpg" 
+               alt="Safa Fried Chicken — delicious crispy chicken combo" 
+               class="about-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/600x450/c0392b/ffffff?text=Safa+Chicken'" />
+          <div class="about-badge">
+            <span class="badge-icon">🍗</span>
+            <span class="badge-text">Freshly Made<br/>Every Day</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <span class="section-label">About Us</span>
+          <h2 class="section-title">Toronto's Home for <br/>Comfort Food</h2>
+          <p class="about-desc">
+            Welcome to <strong>Safa Fried Chicken & Cafe</strong>, your neighbourhood 
+            restaurant on Danforth Avenue in Toronto. We serve up crispy, golden fried 
+            chicken that's made fresh to order — seasoned to perfection and impossible 
+            to resist.
+          </p>
+          <p class="about-desc">
+            From hearty <strong>chicken biryani</strong> and rich <strong>beef tehari</strong> 
+            to satisfying <strong>breakfast sandwiches</strong> and authentic 
+            <strong>South Asian Bangladeshi snacks</strong>, we've got something for 
+            every craving.
+          </p>
+          <p class="about-desc">
+            Come visit us at <strong>2929 Danforth Ave</strong> or order online for 
+            fast delivery right to your door!
+          </p>
+
+          <!-- Features -->
+          <ul class="about-features" aria-label="Restaurant highlights">
+            <li><span class="feature-icon">✓</span> Freshly prepared daily</li>
+            <li><span class="feature-icon">✓</span> Authentic South Asian recipes</li>
+            <li><span class="feature-icon">✓</span> Dine in, takeout &amp; delivery</li>
+            <li><span class="feature-icon">✓</span> Breakfast, lunch &amp; dinner</li>
+          </ul>
+
+          <a href="#order" class="btn btn-primary">Order Online Now</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       POPULAR ITEMS SECTION
+       Edit item names, descriptions and images as needed.
+       TO UPDATE IMAGES: Replace food1.jpg–food6.jpg
+  ============================================================ -->
+  <section class="menu section-pad" id="menu" aria-label="Popular menu items">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-label">What We Serve</span>
+        <h2 class="section-title">Our Popular Items</h2>
+        <p class="section-subtitle">
+          Order online for delivery, or come visit us at 2929 Danforth Ave
+        </p>
+      </div>
+
+      <div class="menu-grid">
+
+        <!-- Item 1: Fried Chicken Combo -->
+        <article class="menu-card" aria-label="Fried Chicken Combo">
+          <div class="menu-card-img-wrap">
+            <img src="images/food1.jpg" 
+                 alt="Crispy Fried Chicken Combo with fries and drink" 
+                 class="menu-card-img"
+                 loading="lazy"
+                 onerror="this.src='https://placehold.co/400x300/e74c3c/ffffff?text=Fried+Chicken+Combo'" />
+            <span class="menu-badge">🔥 Popular</span>
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Fried Chicken</h3>
+            <p class="menu-card-desc">
+              Juicy, crispy fried chicken pieces with your choice of sides. 
+              Perfect for a satisfying meal.
+            </p>
+            <a href="#order" class="btn-text-link">Order Now →</a>
+          </div>
+        </article>
+
+        <!-- Item 2: Chicken Wings -->
+        <article class="menu-card" aria-label="Chicken Wings">
+          <div class="menu-card-img-wrap">
+            <img src="images/food2.jpg" 
+                 alt="Crispy chicken wings with dipping sauce" 
+                 class="menu-card-img"
+                 loading="lazy"
+                 onerror="this.src='https://placehold.co/400x300/e67e22/ffffff?text=Chicken+Wings'" />
+            <span class="menu-badge popular-2">⭐ Fan Fave</span>
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Chicken Burger Combo</h3>
+            <p class="menu-card-desc">
+              A classic sandwich featuring a seasoned chicken patty served in a soft bun.
+            </p>
+            <a href="#order" class="btn-text-link">Order Now →</a>
+          </div>
+        </article>
+
+        <!-- Item 3: Chicken Biryani -->
+        <article class="menu-card" aria-label="Chicken Biryani">
+          <div class="menu-card-img-wrap">
+            <img src="images/food3.jpg" 
+                 alt="Fragrant chicken biryani with spices" 
+                 class="menu-card-img"
+                 loading="lazy"
+                 onerror="this.src='https://placehold.co/400x300/f39c12/ffffff?text=Chicken+Biryani'" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Chicken Biryani</h3>
+            <p class="menu-card-desc">
+              Aromatic basmati rice cooked with tender chicken and authentic 
+              South Asian spices. A true classic.
+            </p>
+            <a href="#order" class="btn-text-link">Order Now →</a>
+          </div>
+        </article>
+
+        <!-- Item 4: Beef Tehari -->
+        <article class="menu-card" aria-label="Beef Tehari">
+          <div class="menu-card-img-wrap">
+            <img src="images/food4.jpg" 
+                 alt="Beef tehari — fragrant rice and beef dish" 
+                 class="menu-card-img"
+                 loading="lazy"
+                 onerror="this.src='https://placehold.co/400x300/c0392b/ffffff?text=Beef+Tehari'" />
+            <span class="menu-badge popular-3">🌶️ Signature</span>
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Chicken Roll</h3>
+            <p class="menu-card-desc">
+              Soft flatbread wrapped around seasoned chicken for a convenient and satisfying meal.
+            </p>
+            <a href="#order" class="btn-text-link">Order Now →</a>
+          </div>
+        </article>
+
+        <!-- Item 5: Breakfast Sandwiches -->
+        <article class="menu-card" aria-label="Breakfast Items">
+          <div class="menu-card-img-wrap">
+            <img src="images/food5.jpg" 
+                 alt="Breakfast sandwich with egg and cheese" 
+                 class="menu-card-img"
+                 loading="lazy"
+                 onerror="this.src='https://placehold.co/400x300/27ae60/ffffff?text=Breakfast+Items'" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">2 Pics (1 Leg + 1 Thigh) + Fries & Drink</h3>
+            <p class="menu-card-desc">
+              Two pieces of chicken including one leg and one thigh, served with fries and a drink.
+            </p>
+            <a href="#order" class="btn-text-link">Order Now →</a>
+          </div>
+        </article>
+
+        <!-- Item 6: South Asian Snacks -->
+        <article class="menu-card" aria-label="South Asian Snacks">
+          <div class="menu-card-img-wrap">
+            <img src="images/food6.jpg" 
+                 alt="South Asian Bangladeshi snacks and comfort food" 
+                 class="menu-card-img"
+                 loading="lazy"
+                 onerror="this.src='https://placehold.co/400x300/8e44ad/ffffff?text=South+Asian+Snacks'" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Singara</h3>
+            <p class="menu-card-desc">
+              A savory vegetarian pastry filled with spiced potatoes and peas.
+            </p>
+            <a href="#order" class="btn-text-link">Order Now →</a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Order CTA after menu -->
+      <div class="menu-cta">
+        <p>View the full menu and order online through our delivery partners:</p>
+        <div class="menu-cta-buttons">
+          <!-- ORDER LINKS: Update these href values -->
+          <a href="https://www.ubereats.com/ca/store/safa-fried-chicken-%26-cafe/7oANX5_HVZKveiQ2ai6fPQ?srsltid=AfmBOoolUfrnOcPkfQsRQlzRJjUm2km4k4RpM7RHUYoJVXOYVTaQxnl1" class="btn btn-uber" target="_blank" rel="noopener noreferrer">
+            🚗 Uber Eats
+          </a>
+          <a href="https://www.skipthedishes.com/safa-fried-chicken-and-cafe" class="btn btn-skip" target="_blank" rel="noopener noreferrer">
+            ⚡ SkipTheDishes
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       GALLERY SECTION
+       TO UPDATE: Replace food1.jpg–food6.jpg with new photos.
+       Use square or 4:3 ratio images for best results.
+  ============================================================ -->
+  <section class="gallery section-pad" id="gallery" aria-label="Food gallery">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-label">Gallery</span>
+        <h2 class="section-title">Made Fresh Every Day</h2>
+        <p class="section-subtitle">Take a look at what's cooking at Safa</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Gallery images — replace src with your own food photos -->
+        <figure class="gallery-item gallery-item-large">
+          <img src="images/food1.jpg" 
+               alt="Safa fried chicken combo" 
+               class="gallery-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/800x600/e74c3c/ffffff?text=Safa+Food+1'" />
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="images/food2.jpg" 
+               alt="Crispy chicken wings" 
+               class="gallery-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/400x400/e67e22/ffffff?text=Safa+Food+2'" />
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="images/food3.jpg" 
+               alt="Chicken biryani" 
+               class="gallery-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/400x400/f39c12/ffffff?text=Safa+Food+3'" />
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="images/food4.jpg" 
+               alt="Beef tehari" 
+               class="gallery-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/400x400/c0392b/ffffff?text=Safa+Food+4'" />
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="images/food5.jpg" 
+               alt="Breakfast sandwich" 
+               class="gallery-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/400x400/27ae60/ffffff?text=Safa+Food+5'" />
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="images/food6.jpg" 
+               alt="South Asian snacks" 
+               class="gallery-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/400x400/8e44ad/ffffff?text=Safa+Food+6'" />
+        </figure>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SPECIALS / FLYERS SECTION
+       
+       HOW TO UPDATE THE FLYER:
+       1. Save your new flyer image as "flyer.jpg"
+       2. Upload it to the /images/ folder
+       3. It will automatically show on the website!
+       
+       No code changes needed — just replace the image file.
+       Supported formats: .jpg, .png, .webp
+       Recommended size: 800x1000 pixels (portrait) or 1000x800 (landscape)
+  ============================================================ -->
+  <section class="specials section-pad" id="specials" aria-label="Current specials and promotions">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-label">Promotions</span>
+        <h2 class="section-title">Current Specials &amp; Deals</h2>
+        <p class="section-subtitle">Check back regularly for our latest offers</p>
+      </div>
+
+      <div class="specials-inner">
+
+        <div class="flyer-wrap">
+          <!--
+          ============================================================
+          FLYER IMAGE
+          TO UPDATE THE FLYER:
+          Simply replace the file at: /images/flyer.jpg
+          The website will automatically show your new flyer.
+          ============================================================
+          -->
+          <img src="images/flyer.jpg" 
+               alt="Safa Fried Chicken & Cafe — Current Specials and Promotions" 
+               class="flyer-img"
+               loading="lazy"
+               onerror="this.style.display='none'; document.getElementById('flyer-placeholder').style.display='flex';" />
+
+          <!-- This placeholder shows if no flyer image is found -->
+          <div class="flyer-placeholder" id="flyer-placeholder" style="display:none;" 
+               aria-label="Specials coming soon">
+            <div class="flyer-placeholder-inner">
+              <span class="flyer-placeholder-icon">🍗</span>
+              <h3>Specials Coming Soon!</h3>
+              <p>Follow us on social media for the latest deals and promotions.</p>
+              <p class="flyer-update-note">
+                <em>(Owner: Replace <code>images/flyer.jpg</code> to show your flyer here)</em>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order CTA next to flyer -->
+        <div class="specials-cta">
+          <h3>Don't Miss Out!</h3>
+          <p>
+            Order online today and enjoy our freshest deals. 
+            Available on your favourite delivery platforms.
+          </p>
+          <!-- ORDER LINKS: Update these href values -->
+          <a href="https://www.ubereats.com/ca/store/safa-fried-chicken-%26-cafe/7oANX5_HVZKveiQ2ai6fPQ?srsltid=AfmBOoolUfrnOcPkfQsRQlzRJjUm2km4k4RpM7RHUYoJVXOYVTaQxnl1" class="btn btn-uber btn-full" target="_blank" rel="noopener noreferrer">
+            🚗 Order on Uber Eats
+          </a>
+          <a href="https://www.skipthedishes.com/safa-fried-chicken-and-cafe" class="btn btn-skip btn-full" target="_blank" rel="noopener noreferrer">
+            ⚡ Order on SkipTheDishes
+          </a>
+          <div class="specials-hours">
+            <h4>📅 Hours</h4>
+            <!--
+              CONTACT INFO: Update opening hours below.
+              Format: Day: Time
+            -->
+            <ul class="hours-list">
+              <li><span>Monday – Friday</span><span>6:00 AM – 12:00 AM</span></li>
+              <li><span>Saturday</span><span>6:00 AM – 12:00 AM</span></li>
+              <li><span>Sunday</span><span>6:00 AM – 12:00 AM</span></li>
+            </ul>
+            <p class="hours-note">
+              ⚠️ Hours may vary — call us to confirm holiday hours.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       LOCATION SECTION
+       The Google Maps embed automatically shows the restaurant location.
+  ============================================================ -->
+  <section class="location section-pad" id="location" aria-label="Location and directions">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-label">Find Us</span>
+        <h2 class="section-title">Visit Us in Toronto</h2>
+        <p class="section-subtitle">We're on Danforth Avenue — easy to find, easy to love</p>
+      </div>
+
+      <div class="location-grid">
+
+        <!-- Address and directions info -->
+        <div class="location-info">
+          <div class="location-card">
+
+            <div class="location-detail">
+              <span class="location-icon" aria-hidden="true">📍</span>
+              <div>
+                <h3>Address</h3>
+                <!--
+                  CONTACT INFO: Update address if it changes.
+                -->
+                <address>
+                  <strong>Safa Fried Chicken &amp; Cafe</strong><br/>
+                  2929 Danforth Ave<br/>
+                  Toronto, ON M4C 1M4<br/>
+                  Canada
+                </address>
+              </div>
+            </div>
+
+            <div class="location-detail">
+              <span class="location-icon" aria-hidden="true">📞</span>
+              <div>
+                <h3>Phone</h3>
+                <!--
+                  CONTACT INFO: Replace the phone number below.
+                  Keep the tel: link format for click-to-call on phones.
+                  Example: href="tel:+14165551234"
+                -->
+                <a href="tel:+14166916374" class="location-phone">
+                  (416) 691-6374
+                </a>
+                <p class="tap-to-call">Tap to call on mobile</p>
+              </div>
+            </div>
+
+            <div class="location-detail">
+              <span class="location-icon" aria-hidden="true">🚌</span>
+              <div>
+                <h3>Transit</h3>
+                <p>Accessible by TTC — Danforth Ave bus route. Close to Danforth subway stations.</p>
+              </div>
+            </div>
+
+            <!-- Get Directions Button -->
+            <a href="https://www.google.com/maps/dir/?api=1&destination=2929+Danforth+Ave,+Toronto,+ON+M4C+1M4" 
+               class="btn btn-directions"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Get directions to Safa Fried Chicken on Google Maps">
+              🗺️ Get Directions on Google Maps
+            </a>
+
+          </div>
+        </div>
+
+        <!-- Google Maps Embed -->
+        <!--
+          This Google Maps embed shows 2929 Danforth Ave automatically.
+          No API key needed for basic embeds.
+          If the map doesn't load, the iframe shows a fallback link.
+        -->
+        <div class="map-wrap">
+          <iframe
+            title="Map showing Safa Fried Chicken & Cafe at 2929 Danforth Ave Toronto"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2886.0!2d-79.2991!3d43.6914!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89d4cc9d8b3fffff%3A0x0!2s2929+Danforth+Ave%2C+Toronto%2C+ON+M4C+1M4%2C+Canada!5e0!3m2!1sen!2sca!4v1000000000000!5m2!1sen!2sca"
+            class="map-iframe"
+            loading="lazy"
+            allowfullscreen=""
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CONTACT SECTION
+       CONTACT INFO: Update phone, email, and social media links below.
+  ============================================================ -->
+  <section class="contact section-pad" id="contact" aria-label="Contact us">
+    <div class="container">
+
+      <div class="section-header section-header-light">
+        <span class="section-label section-label-light">Get In Touch</span>
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-subtitle">We'd love to hear from you</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Phone -->
+        <div class="contact-card">
+          <div class="contact-icon" aria-hidden="true">📞</div>
+          <h3>Call Us</h3>
+          <p>Give us a call for inquiries, catering, or group orders</p>
+          <!--
+            CONTACT INFO: Replace with actual phone number.
+            href="tel:+14166916374" — format: country code + area code + number
+            Display text: (416) 691-6374
+          -->
+          <a href="tel:+14166916374" class="contact-link contact-phone">
+            (416) 691-6374
+          </a>
+          <span class="contact-note">Tap to call on mobile 📱</span>
+        </div>
+
+        <!-- Email -->
+        <div class="contact-card">
+          <div class="contact-icon" aria-hidden="true">✉️</div>
+          <h3>Email Us</h3>
+          <p>Send us an email for catering inquiries or feedback</p>
+          <!--
+            CONTACT INFO: Replace with actual email address.
+            href="mailto:info@safarestaurant.ca"
+          -->
+          <a href="mailto:info@safachicken.ca" class="contact-link">
+            info@safachicken.ca
+          </a>
+          <span class="contact-note">We reply within 24 hours</span>
+        </div>
+
+        <!-- Address -->
+        <div class="contact-card">
+          <div class="contact-icon" aria-hidden="true">📍</div>
+          <h3>Visit Us</h3>
+          <p>Come dine with us or pick up your order</p>
+          <address class="contact-address">
+            2929 Danforth Ave<br/>
+            Toronto, ON M4C 1M4<br/>
+            Canada
+          </address>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=2929+Danforth+Ave,+Toronto,+ON+M4C+1M4"
+             class="contact-link"
+             target="_blank"
+             rel="noopener noreferrer">
+            Get Directions →
+          </a>
+        </div>
+
+        <!-- Order Online Card -->
+        <div class="contact-card contact-card-order">
+          <div class="contact-icon" aria-hidden="true">🍗</div>
+          <h3>Order Online</h3>
+          <p>The fastest way to get your food — order through our delivery partners</p>
+          <!-- ORDER LINKS: Update these href values -->
+          <a href="https://www.ubereats.com/ca/store/safa-fried-chicken-%26-cafe/7oANX5_HVZKveiQ2ai6fPQ?srsltid=AfmBOoolUfrnOcPkfQsRQlzRJjUm2km4k4RpM7RHUYoJVXOYVTaQxnl1" class="btn btn-uber btn-full" target="_blank" rel="noopener noreferrer">
+            Uber Eats
+          </a>
+          <a href="https://www.skipthedishes.com/safa-fried-chicken-and-cafe" class="btn btn-skip btn-full" target="_blank" rel="noopener noreferrer">
+            SkipTheDishes
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand column -->
+        <div class="footer-brand">
+          <img src="images/logo.jpg" 
+               alt="Safa Fried Chicken & Cafe" 
+               class="footer-logo"
+               onerror="this.style.display='none'" />
+          <h3 class="footer-name">Safa Fried Chicken &amp; Cafe</h3>
+          <p class="footer-tagline">Fresh Fried Chicken &amp; Comfort Food<br/>on Danforth Ave, Toronto</p>
+        </div>
+
+        <!-- Quick Links column -->
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu Items</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#specials">Specials</a></li>
+            <li><a href="#location">Location</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Order column -->
+        <div class="footer-order">
+          <h4>Order Online</h4>
+          <!-- ORDER LINKS: Update href values below -->
+          <a href="https://www.ubereats.com/ca/store/safa-fried-chicken-%26-cafe/7oANX5_HVZKveiQ2ai6fPQ?srsltid=AfmBOoolUfrnOcPkfQsRQlzRJjUm2km4k4RpM7RHUYoJVXOYVTaQxnl1" class="footer-order-link uber" target="_blank" rel="noopener noreferrer">
+            🚗 Uber Eats
+          </a>
+          <a href="https://www.skipthedishes.com/safa-fried-chicken-and-cafe" class="footer-order-link skip" target="_blank" rel="noopener noreferrer">
+            ⚡ SkipTheDishes
+          </a>
+          <div class="footer-contact">
+            <h4>Contact</h4>
+            <!-- CONTACT INFO: Update phone and email -->
+            <a href="tel:+14166916374" class="footer-contact-link">📞 (416) 691-6374</a>
+            <a href="mailto:info@safachicken.ca" class="footer-contact-link">✉️ info@safachicken.ca</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer bottom bar -->
+      <div class="footer-bottom">
+        <p>
+          &copy; <span id="year"></span> Safa Fried Chicken &amp; Cafe. All rights reserved.
+          &nbsp;|&nbsp;
+          <a href="https://www.google.com/maps/dir/?api=1&destination=2929+Danforth+Ave,+Toronto,+ON+M4C+1M4" 
+             target="_blank" rel="noopener noreferrer">
+            2929 Danforth Ave, Toronto ON
+          </a>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       FLOATING ORDER BUTTON
+       This button stays visible as the user scrolls.
+       Clicking it scrolls to the order section.
+  ============================================================ -->
+  <div class="floating-order" id="floatingOrder" role="complementary" aria-label="Quick order button">
+    <a href="#order" class="floating-btn" aria-label="Order food online now">
+      🍗 Order Now
+    </a>
+  </div>
+
+
+  <!-- ============================================================
+       MINIMAL JAVASCRIPT
+       Only used for:
+       1. Mobile menu toggle
+       2. Smooth scroll behavior
+       3. Navbar scroll effect
+       4. Auto-updating copyright year
+       5. Showing/hiding floating button
+  ============================================================ -->
+  <script>
+    // ----------------------------------------
+    // Auto-update copyright year in footer
+    // No maintenance needed — updates automatically
+    // ----------------------------------------
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ----------------------------------------
+    // Mobile hamburger menu toggle
+    // ----------------------------------------
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const navMenu = document.getElementById('navMenu');
+
+    hamburgerBtn.addEventListener('click', function () {
+      const isOpen = navMenu.classList.toggle('nav-menu-open');
+      hamburgerBtn.classList.toggle('hamburger-open');
+      hamburgerBtn.setAttribute('aria-expanded', isOpen.toString());
+    });
+
+    // Close menu when a nav link is clicked (mobile)
+    document.querySelectorAll('.nav-link').forEach(function (link) {
+      link.addEventListener('click', function () {
+        navMenu.classList.remove('nav-menu-open');
+        hamburgerBtn.classList.remove('hamburger-open');
+        hamburgerBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // ----------------------------------------
+    // Navbar background on scroll
+    // ----------------------------------------
+    const navbar = document.querySelector('.navbar');
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 80) {
+        navbar.classList.add('navbar-scrolled');
+      } else {
+        navbar.classList.remove('navbar-scrolled');
+      }
+    });
+
+    // ----------------------------------------
+    // Floating order button — show after hero
+    // ----------------------------------------
+    const floatingOrder = document.getElementById('floatingOrder');
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 500) {
+        floatingOrder.classList.add('floating-order-visible');
+      } else {
+        floatingOrder.classList.remove('floating-order-visible');
+      }
+    });
+
+    // ----------------------------------------
+    // Smooth scrolling for anchor links
+    // ----------------------------------------
+    document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+      anchor.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const navHeight = navbar.offsetHeight;
+          const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight;
+          window.scrollTo({
+            top: targetPosition,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // ----------------------------------------
+    // Simple fade-in animation on scroll
+    // Uses IntersectionObserver (no jQuery needed)
+    // ----------------------------------------
+    if ('IntersectionObserver' in window) {
+      const fadeElements = document.querySelectorAll(
+        '.menu-card, .gallery-item, .contact-card, .about-grid, .location-grid'
+      );
+
+      const fadeObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('fade-in-visible');
+            fadeObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      fadeElements.forEach(function (el) {
+        el.classList.add('fade-in-ready');
+        fadeObserver.observe(el);
+      });
+    }
+  </script>
+
+</body>
+</html>
